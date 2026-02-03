@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 function Register() {
   const navigate = useNavigate();
 
-  // form state
+  
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -14,10 +14,10 @@ function Register() {
     agency: "",
   });
 
-  // popup state
+  
   const [showError, setShowError] = useState(false);
 
-  // handle input change
+  
   const handleChange = (e) => {
     setForm({
       ...form,
@@ -25,18 +25,18 @@ function Register() {
     });
   };
 
-  // handle submit
+  
   const handleSubmit = () => {
     const { name, phone, email, password, agency } = form;
 
-    // validation
+    
     if (!name || !phone || !email || !password || !agency) {
       setShowError(true);
       setTimeout(() => setShowError(false), 3000);
       return;
     }
 
-    // ✅ success → redirect to account settings
+    
     navigate("/account");
   };
 
@@ -125,3 +125,4 @@ function Register() {
 }
 
 export default Register;
+
