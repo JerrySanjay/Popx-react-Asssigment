@@ -5,7 +5,7 @@ function Account() {
     "https://i.pravatar.cc/150?img=47"
   );
 
-  // handle image change
+ 
   const handleImageChange = (e) => {
     const file = e.target.files[0];
     if (file) {
@@ -50,3 +50,4 @@ function Account() {
 }
 
 export default Account;
+
