@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 24px;
+}
+
+.bottom {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+label {
+  font-size: 13px;
+  color: #6c2cff;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.primary {
+  background: #6c2cff;
+  color: #fff;
+}
+
+.secondary {
+  background: #d9c7ff;
+  color: #3a1a8f;
+}
+
+.disabled {
+  background: #ccc;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.radio-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 12px 0 6px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 80px;
+}
+
+.radio-group label {
+  font-size: 14px;
+  color: #000;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 400px;
+}
+
+.alert {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border-radius: 6px;
+  width: 90%;
+  max-width: 420px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  border-left: 6px solid #f4c430;
+  z-index: 1000;
+}
+
+.alert span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.alert button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.profile {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+
+.image-wrapper img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #6c2cff;
+  color: #fff;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.email {
+  font-size: 13px;
+  color: #666;
+}
+
+.description {
+  font-size: 14px;
+  color: #555;
+  margin-top: 16px;
+  line-height: 1.5;
+}
+
+.divider {
+  border: none;
+  border-top: 1px dashed #ddd;
+  margin-top: 20px;
+}
